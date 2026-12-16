@@ -1,0 +1,115 @@
+[
+ {
+    "slug": "bus-booking-application",
+    "title": "Bus Booking Application",
+    "categoryKey": "full-stack",
+    "categoryLabel": "Full-Stack",
+    "tagline": "A bus ticket booking web app with smart gender-based seat rules.",
+    "description": "A full-stack bus booking app built with React, Java, Spring Boot, and MySQL. Users can search routes, pick seats, and book safely with gender-based seat checks.",
+    "coverImage": "/media/projects/bus-booking.png",
+    "coverAlt": "Bus Booking Application interface and seat layout preview",
+    "tech": [
+      "Java",
+      "Spring Boot",
+      "React",
+      "REST API",
+      "MySQL",
+      "Maven",
+      "HTML5 & CSS3"
+    ],
+    "liveUrl": "https://busbook-app.netlify.app",
+    "githubUrl": null,
+    "highlights": [
+      "Smart gender checks to keep adjacent seats safe for solo travelers",
+      "Easy React seat map showing open, booked, and reserved seats",
+      "Clean Spring Boot (Controller, Service, Repository, Model) & MySQL backend"
+    ],
+    "overview": "A simple, full-stack bus ticket booking web app built for safe and easy travel. Users can search buses between cities, view open seats on a live layout, and book or cancel tickets—while built-in gender rules automatically protect adjacent seats for solo female travelers.",
+    "challenge": "During overnight bus trips, basic booking apps often seat solo female passengers next to male travelers, or let two people book the same seat at once when booking rules and database checks are mixed together.",
+    "approach": [
+      "Build a clear React, HTML5, and CSS3 seat map that shows open, booked, and gender-restricted seats.",
+      "Add gender check rules in the Spring Boot Service layer so adjacent seats follow safe seating rules before a ticket is confirmed.",
+      "Create clean REST APIs in the Controller layer to search buses, check seats, and book or cancel tickets.",
+      "Save bus schedules, passenger gender details, and ticket records safely in MySQL using the Repository and Model layers."
+    ],
+    "outcome": "A fast, easy-to-use bus booking app that pairs a clean React screen with a reliable Spring Boot backend and safer gender-based seating.",
+    "architecture": ["React UI", "Controller", "Service", "Repository", "Model"],
+    "linksNote": "Click the banner above to open the live Bus Booking web app. A public repository link has not been supplied yet—the GitHub button opens Antony's GitHub profile.",
+    "featured": true,
+    "sortOrder": 1
+  },
+  {
+    "slug": "mobile-expiry-alert-system",
+    "title": "Mobile-Based Expiry Alert System",
+    "categoryKey": "full-stack",
+    "categoryLabel": "Full-Stack",
+    "tagline": "Blocks expired items at the billing counter and alerts shop owners on near-expiry stock so they can sell it fast.",
+    "description": "A POS billing and inventory alert system that stops expired products from being billed and notifies shop owners with exact item-by-item expiry countdowns.",
+    "coverImage": "/media/projects/expiry-alert.png",
+    "coverAlt": "Mobile-Based Expiry Alert System POS and inventory dashboard preview",
+    "tech": [
+      "Flutter",
+      "Dart",
+      "JavaScript",
+      "HTML5 & CSS3",
+      "Real-Time Sync",
+      "IRJET 2025"
+    ],
+    "liveUrl": "https://fresh-alert-290f4.web.app",
+    "githubUrl": "https://github.com/AntonyWilson210/freshalert",
+    "highlights": [
+      "Blocks expired products directly on the POS billing screen",
+      "Exact shop-owner alerts (e.g., 10 Bananas in 4 days, 2 Milk 500ml in 5 days)",
+      "Wireless phone-to-laptop barcode scanner & FEFO batch billing"
+    ],
+    "overview": "Customers sometimes accidentally buy expired groceries, while shop owners lose money when perishable items expire unnoticed on the shelf. FreshAlert protects buyers at the billing counter by blocking already-expired products and gives shop owners clear countdown alerts—such as '15 items expiring within 3–7 days', '10 Bananas expire in 4 days', or '2 Milk (500 ml) expire in 5 days'—so they can clear near-expiry stock quickly.",
+    "challenge": "During fast checkout, expired batches can slip into a customer's bag, and store owners lack a simple dashboard showing exactly which items and quantities will expire in the next few days.",
+    "approach": [
+      "Trigger an immediate billing-counter alert that blocks expired items from being added to a customer's bill.",
+      "Display item-level expiry countdowns on the owner dashboard (such as 10 Bananas in 4 days or 2 Milk 500 ml in 5 days) to help clear stock early.",
+      "Pair a mobile phone camera as a wireless barcode scanner gun that automatically picks the oldest valid batch first (FEFO).",
+      "Future Roadmap: Capture the buyer's phone number on the bill for short-expiry items (5–6 days left) to send automated home reminders like 'Your Milk expires in 2 days—use it soon (ignore if already used).'"
+    ],
+    "outcome": "A live inventory and POS billing web app (published in IRJET, Nov 2025) that prevents expired items from being sold and helps shop owners move near-expiry stock before it becomes waste.",
+    "linksNote": "Click the banner above to open the live FreshAlert app (login or sign up required).",
+    "featured": true,
+    "sortOrder": 2
+  },
+  {
+    "slug": "secure-ai-land-litigation-detection",
+    "title": "Secure AI-Based Land Litigation Detection System",
+    "categoryKey": "ai-security",
+    "categoryLabel": "AI & Security",
+    "tagline": "Instant land ownership, tax status, and legal dispute checks using a single survey number.",
+    "description": "A land record verification web app that checks current and past owners, tax history, and court disputes by survey number through a clean, secure interface.",
+    "coverImage": "/media/projects/land-litigation.png",
+    "coverAlt": "Secure AI-Based Land Litigation Detection System survey lookup preview",
+    "tech": [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "HTML5 & CSS3",
+      "Vite",
+      "Cyber Security"
+    ],
+    "liveUrl": "https://landwatch-litigation-system.vercel.app/",
+    "githubUrl": "https://github.com/AntonyWilson210/landwatch-litigation-system",
+    "highlights": [
+      "One-step search using a property survey number",
+      "Shows current owner, past ownership chain, and tax status",
+      "Flags active legal disputes and litigation risks early"
+    ],
+    "overview": "Buying land without checking hidden legal disputes or unpaid taxes can trap buyers in years of court cases. LandWatch lets users enter a land survey number to view ownership history, tax clearance, and AI-flagged litigation risks in one clear report.",
+    "challenge": "Property ownership papers, tax receipts, and court dispute records are scattered across separate offices, making manual verification slow and easy to miss.",
+    "approach": [
+      "Build a responsive React and Tailwind CSS search interface centered around a single survey number input.",
+      "Display current and previous ownership timelines alongside tax payment records in clear status cards.",
+      "Use AI-assisted risk scoring to flag potential boundary or legal disputes before a transaction happens.",
+      "Enforce secure access controls so sensitive property records are viewed safely."
+    ],
+    "outcome": "A live web interface that turns complex property verification into a fast, easy-to-read check for buyers and officers.",
+    "linksNote": "Click the banner above to open the live LandWatch Litigation Detection interface.",
+    "featured": true,
+    "sortOrder": 3
+  }
+]

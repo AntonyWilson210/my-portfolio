@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Bus Booking Application cover placeholder</title>
+  <desc id="desc">A navy cover with teal gradients, a simple bus illustration and the project title. Replace with a real project screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="0.55" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0F3B3A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#94A3B8" stroke-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <g transform="translate(710 180)">
+    <rect x="0" y="0" width="330" height="350" rx="40" fill="#F8FAFC" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.35"/>
+    <rect x="44" y="58" width="242" height="150" rx="28" fill="#0F172A" stroke="#2DD4BF" stroke-opacity="0.7" stroke-width="3"/>
+    <rect x="68" y="82" width="60" height="54" rx="12" fill="#2DD4BF" fill-opacity="0.8"/>
+    <rect x="140" y="82" width="60" height="54" rx="12" fill="#60A5FA" fill-opacity="0.7"/>
+    <rect x="212" y="82" width="48" height="54" rx="12" fill="#2DD4BF" fill-opacity="0.35"/>
+    <rect x="64" y="152" width="202" height="38" rx="10" fill="#2DD4BF" fill-opacity="0.13"/>
+    <circle cx="104" cy="222" r="30" fill="#0B1120" stroke="#94A3B8" stroke-opacity="0.6" stroke-width="3"/>
+    <circle cx="230" cy="222" r="30" fill="#0B1120" stroke="#94A3B8" stroke-opacity="0.6" stroke-width="3"/>
+    <path d="M110 280h124" stroke="url(#accent)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M142 302h60" stroke="#94A3B8" stroke-opacity="0.4" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif">
+    <text x="90" y="150" fill="#2DD4BF" font-size="22" font-weight="700" letter-spacing="5">BACKEND PROJECT</text>
+    <text x="90" y="290" fill="#F8FAFC" font-size="74" font-weight="700" letter-spacing="-2">Bus Booking</text>
+    <text x="90" y="375" fill="#F8FAFC" font-size="74" font-weight="700" letter-spacing="-2">Application</text>
+    <text x="90" y="455" fill="#94A3B8" font-size="28">Spring Boot · Layered architecture · Maven</text>
+    <g transform="translate(90 560)">
+      <rect width="300" height="56" rx="28" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.4"/>
+      <text x="150" y="36" fill="#99F6E4" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="1">PROJECT COVER PLACEHOLDER</text>
+    </g>
+  </g>
+</svg>

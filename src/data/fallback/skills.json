@@ -1,0 +1,46 @@
+[
+  {
+    "category": "Backend",
+    "icon": "server",
+    "blurb": "Service layers, domain logic and APIs that stay readable as they grow.",
+    "skills": [
+      { "name": "Core Java", "icon": "java", "usedIn": ["Bus Booking Application"] },
+      { "name": "OOPs", "icon": "java", "usedIn": ["Bus Booking Application"] },
+      { "name": "Spring Boot", "icon": "springboot", "usedIn": ["Bus Booking Application"] },
+      { "name": "REST APIs", "icon": "rest", "usedIn": ["Bus Booking Application"] },
+      { "name": "Maven", "icon": "maven", "usedIn": ["Bus Booking Application"] }
+    ]
+  },
+  {
+    "category": "Frontend",
+    "icon": "layout",
+    "blurb": "Accessible, responsive interfaces with deliberate spacing and motion.",
+    "skills": [
+      { "name": "HTML5", "icon": "html5", "usedIn": ["Bus Booking Application", "LandWatch", "This portfolio"] },
+      { "name": "CSS3", "icon": "css3", "usedIn": ["Bus Booking Application", "LandWatch", "This portfolio"] },
+      { "name": "JavaScript ES6+", "icon": "javascript", "usedIn": ["Bus Booking Application", "LandWatch", "This portfolio"] },
+      { "name": "React.js", "icon": "react", "usedIn": ["Bus Booking Application", "LandWatch", "This portfolio"] },
+      { "name": "Tailwind CSS", "icon": "tailwind", "usedIn": ["LandWatch", "This portfolio"] }
+    ]
+  },
+  {
+    "category": "Database",
+    "icon": "database",
+    "blurb": "Relational modelling, query design and data integrity with JPA.",
+    "skills": [
+      { "name": "MySQL", "icon": "mysql", "usedIn": ["Bus Booking Application"] }
+    ]
+  },
+  {
+    "category": "Tools",
+    "icon": "wrench",
+    "blurb": "The day-to-day toolkit behind the build, review and deploy loop.",
+    "skills": [
+      { "name": "Git", "icon": "git", "usedIn": ["Bus Booking Application", "FreshAlert", "LandWatch", "This portfolio"] },
+      { "name": "GitHub", "icon": "github", "usedIn": ["Bus Booking Application", "FreshAlert", "LandWatch", "This portfolio"] },
+      { "name": "Eclipse", "icon": "eclipse", "usedIn": ["Bus Booking Application"] },
+      { "name": "VS Code", "icon": "vscode", "usedIn": ["Bus Booking Application", "FreshAlert", "LandWatch", "This portfolio"] },
+      { "name": "Vite", "icon": "vite", "usedIn": ["LandWatch", "This portfolio"] }
+    ]
+  }
+]

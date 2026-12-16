@@ -1,0 +1,27 @@
+package com.antonywilson.portfolio.controller;
+
+import com.antonywilson.portfolio.dto.ProfileDto;
+import com.antonywilson.portfolio.service.ProfileService;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.tags.Tag;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/api/profile")
+@Tag(name = "Profile", description = "Portfolio owner profile and contact links")
+public class ProfileController {
+
+    private final ProfileService profileService;
+
+    public ProfileController(ProfileService profileService) {
+        this.profileService = profileService;
+    }
+
+    @GetMapping
+    @Operation(summary = "Get the portfolio profile")
+    public ProfileDto getProfile() {
+        return profileService.getProfile();
+    }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Antony Wilson S",
+  "role": "Java Full Stack Developer",
+  "roles": [
+    "Java Full Stack Developer",
+    "Spring Boot Developer",
+    "React Developer"
+  ],
+  "tagline": "I build secure backends and calm, useful interfaces.",
+  "summary": "Java Full Stack Developer (B.E. Cyber Security '26) crafting secure Spring Boot backends, REST APIs, and responsive React applications.",
+  "about": [
+    "I am a 2026 B.E. Cyber Security graduate from Paavai Engineering College, Namakkal. My work sits where secure backend engineering meets thoughtful frontend craft: Java and Spring Boot on the server, React and Tailwind CSS in the browser, and MySQL behind the data.",
+    "I have built a layered Spring Boot bus booking application, a mobile-based expiry alert system published with IRJET, and a secure AI-assisted land litigation detection concept. I care about readable code, sensible validation, accessible interfaces, and systems that are easy for the next developer to understand."
+  ],
+  "location": "Kallakurichi, Tamil Nadu",
+  "openTo": "Open to Coimbatore / Chennai / Bengaluru",
+  "availability": "Open to roles & internships",
+  "phone": "+91 9345283609",
+  "phoneHref": "+919345283609",
+  "email": "antonywilson210@gmail.com",
+  "linkedinUrl": "https://www.linkedin.com/in/antony-wilson-s-a24b3a287",
+  "githubUrl": "https://github.com/AntonyWilson210",
+  "photoUrl": "/media/placeholders/Photo.png",
+  "photoAlt": "Portrait of Antony Wilson S",
+  "resumeUrl": "/resume/Antony Wilson S - Resume (2).pdf",
+  "education": {
+    "degree": "B.E. Cyber Security",
+    "college": "Paavai Engineering College, Namakkal",
+    "year": "2026",
+    "cgpa": "7.10"
+  },
+  "publications": [
+    {
+      "title": "Mobile-Based Expiry Alert System",
+      "venue": "IRJET",
+      "date": "Nov 2025",
+      "kind": "Journal publication"
+    },
+    {
+      "title": "Secure Enterprise Data Sharing: Strategies and Solutions",
+      "venue": "NCIICAIT 2K25",
+      "date": "Apr 2025",
+      "kind": "Conference paper"
+    },
+    {
+      "title": "The Full Stack Playbook: Essential Skills for Aspiring Developers",
+      "venue": "CSI Coimbatore Chapter",
+      "date": "Jan 2025",
+      "kind": "Webinar"
+    }
+  ]
+}

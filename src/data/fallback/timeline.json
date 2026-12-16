@@ -1,0 +1,88 @@
+{
+  "experience": [
+    {
+      "title": "Java Full Stack Intern",
+      "organization": "Xplore IT Corp",
+      "location": "Coimbatore",
+      "period": "Jun 22 — Present",
+      "current": true,
+      "result": null,
+      "bullets": [
+        "Java full-stack internship, currently ongoing.",
+        "Based in Coimbatore, with the internship running through December."
+      ]
+    },
+    {
+      "title": "Java Full Stack Trainee",
+      "organization": "Revamp Academy",
+      "location": "Tamil Nadu",
+      "period": "Apr — Aug 2025",
+      "current": false,
+      "result": null,
+      "bullets": [
+        "Java full-stack trainee programme.",
+        "Completed between April and August 2025."
+      ]
+    },
+    {
+      "title": "Cyber Security Intern",
+      "organization": "The Red Users",
+      "location": "Tamil Nadu",
+      "period": "May — Jun 2025",
+      "current": false,
+      "result": null,
+      "bullets": [
+        "Cyber security internship.",
+        "Completed between May and June 2025."
+      ]
+    },
+    {
+      "title": "Cybersecurity Simulation",
+      "organization": "Tata / Forage",
+      "location": "Remote",
+      "period": "Apr 2025",
+      "current": false,
+      "result": null,
+      "bullets": [
+        "Completed the Tata cybersecurity job simulation on Forage.",
+        "April 2025."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "B.E. Cyber Security",
+      "organization": "Paavai Engineering College",
+      "location": "Namakkal, Tamil Nadu",
+      "period": "Class of 2026",
+      "current": false,
+      "result": "CGPA 7.10",
+      "bullets": [
+        "Bachelor of Engineering in Cyber Security.",
+        "Graduating class of 2026."
+      ]
+    },
+    {
+      "title": "Higher Secondary Certificate (HSC)",
+      "organization": "AKT Academic Matric Hr. Sec. School",
+      "location": "Tamil Nadu",
+      "period": "2022",
+      "current": false,
+      "result": "75%",
+      "bullets": [
+        "Completed higher secondary education in 2022."
+      ]
+    },
+    {
+      "title": "Secondary School Leaving Certificate (SSLC)",
+      "organization": "AKT Memorial High School",
+      "location": "Tamil Nadu",
+      "period": "2020",
+      "current": false,
+      "result": "59.4%",
+      "bullets": [
+        "Completed secondary education in 2020."
+      ]
+    }
+  ]
+}

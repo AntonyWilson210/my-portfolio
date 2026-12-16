@@ -1,0 +1,9 @@
+target/
+*.mv.db
+*.trace.db
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+.DS_Store

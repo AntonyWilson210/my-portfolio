@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Secure AI-Based Land Litigation Detection System cover placeholder</title>
+  <desc id="desc">A navy cover with violet and teal gradients, a land record document and scan frame illustration, and the project title. Replace with a real project screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="0.55" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#2E1065"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="0.55" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.18" r="0.7">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#94A3B8" stroke-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <g transform="translate(690 120)">
+    <rect x="0" y="0" width="390" height="490" rx="34" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="3" transform="rotate(4 195 245)"/>
+    <rect x="34" y="30" width="320" height="420" rx="24" fill="#F8FAFC" fill-opacity="0.06" stroke="#94A3B8" stroke-opacity="0.2"/>
+    <rect x="76" y="74" width="160" height="18" rx="9" fill="#A78BFA" fill-opacity="0.7"/>
+    <rect x="76" y="112" width="236" height="12" rx="6" fill="#94A3B8" fill-opacity="0.32"/>
+    <rect x="76" y="140" width="198" height="12" rx="6" fill="#94A3B8" fill-opacity="0.22"/>
+    <g transform="translate(76 190)">
+      <rect width="236" height="122" rx="18" fill="#2DD4BF" fill-opacity="0.1" stroke="#2DD4BF" stroke-opacity="0.35"/>
+      <path d="M22 90l48-44 36 28 44-52 64 68" fill="none" stroke="#2DD4BF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="164" cy="30" r="12" fill="#60A5FA"/>
+    </g>
+    <rect x="76" y="344" width="104" height="52" rx="14" fill="#2563EB" fill-opacity="0.24"/>
+    <rect x="196" y="344" width="116" height="52" rx="14" fill="#7C3AED" fill-opacity="0.22"/>
+    <g transform="translate(30 240)">
+      <path d="M0 0h36v36M398 0h-36v36M0 220h36v-36M398 220h-36v-36" fill="none" stroke="#2DD4BF" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif">
+    <text x="90" y="150" fill="#A78BFA" font-size="22" font-weight="700" letter-spacing="5">AI &amp; SECURITY</text>
+    <text x="90" y="278" fill="#F8FAFC" font-size="64" font-weight="700" letter-spacing="-2">Land Litigation</text>
+    <text x="90" y="352" fill="#F8FAFC" font-size="64" font-weight="700" letter-spacing="-2">Detection</text>
+    <text x="90" y="425" fill="#94A3B8" font-size="26">Survey-number verification · Tax records · Disputes</text>
+    <g transform="translate(90 540)">
+      <rect width="300" height="56" rx="28" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.4"/>
+      <text x="150" y="36" fill="#DDD6FE" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="1">PROJECT COVER PLACEHOLDER</text>
+    </g>
+  </g>
+</svg>

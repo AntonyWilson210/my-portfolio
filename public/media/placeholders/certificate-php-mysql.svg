@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="t d">
+  <title id="t">PHP &amp; MySQL certificate preview placeholder</title>
+  <desc id="d">A clearly marked certificate preview placeholder issued by IIT BOMBAY  SPOKEN TUTORIAL with the score January 2026 · Score 61.11%. Replace with a scanned certificate image.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#2563EB" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#paper)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <rect x="36" y="36" width="1128" height="828" rx="18" fill="none" stroke="#2563EB" stroke-opacity="0.45" stroke-width="4"/>
+  <rect x="56" y="56" width="1088" height="788" rx="10" fill="none" stroke="#2563EB" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="18" fill="#2563EB"/>
+  <rect x="0" y="882" width="1200" height="18" fill="#2563EB"/>
+  <g transform="translate(600 190)" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif">
+    <rect x="-86" y="-86" width="172" height="172" rx="46" fill="#DBEAFE" stroke="#2563EB" stroke-opacity="0.35"/>
+    <text x="0" y="18" fill="#2563EB" font-size="52" font-weight="800" letter-spacing="1">IITB</text>
+    <text x="0" y="150" fill="#475569" font-size="22" font-weight="700" letter-spacing="5">IIT BOMBAY · SPOKEN TUTORIAL</text>
+    <text x="0" y="260" fill="#0F172A" font-size="58" font-weight="700" letter-spacing="-1">PHP &amp; MySQL</text>
+    <text x="0" y="325" fill="#475569" font-size="28">January 2026 · Score 61.11%</text>
+    <path d="M-260 380h520" stroke="#2563EB" stroke-opacity="0.25" stroke-width="2"/>
+    <text x="0" y="448" fill="#0F172A" font-size="24" font-weight="600">This is a preview placeholder — not an issued certificate.</text>
+    <text x="0" y="488" fill="#64748B" font-size="21">Replace with a scan or PDF supplied by the certificate owner.</text>
+    <g transform="translate(0 560)">
+      <rect x="-210" y="-34" width="420" height="68" rx="34" fill="#2563EB" fill-opacity="0.09" stroke="#2563EB" stroke-opacity="0.3"/>
+      <text x="0" y="10" fill="#2563EB" font-size="19" font-weight="700" letter-spacing="3">CERTIFICATE PREVIEW PLACEHOLDER</text>
+    </g>
+  </g>
+  <g font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" fill="#64748B" font-size="18">
+    <text x="110" y="806" letter-spacing="2">ANTONY WILSON S</text>
+    <text x="1090" y="806" text-anchor="end" letter-spacing="2">PORTFOLIO PREVIEW</text>
+  </g>
+  <text x="110" y="136" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" fill="#94A3B8" font-size="18" letter-spacing="4">CERTIFICATE</text>
+  <text x="1090" y="136" text-anchor="end" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" fill="#2563EB" font-size="18" letter-spacing="2">PLACEHOLDER ASSET</text>
+</svg>

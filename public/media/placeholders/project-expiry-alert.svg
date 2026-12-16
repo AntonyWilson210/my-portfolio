@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Mobile-Based Expiry Alert System cover placeholder</title>
+  <desc id="desc">A navy cover with teal gradients, a mobile phone and alert bell illustration and the project title. Replace with a real project screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="0.5" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#94A3B8" stroke-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <g transform="translate(760 110)">
+    <rect x="0" y="0" width="300" height="520" rx="46" fill="#0F172A" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="4"/>
+    <rect x="18" y="18" width="264" height="484" rx="34" fill="#111E37"/>
+    <rect x="110" y="32" width="80" height="12" rx="6" fill="#94A3B8" fill-opacity="0.4"/>
+    <g transform="translate(54 94)">
+      <rect width="192" height="160" rx="24" fill="#2563EB" fill-opacity="0.16" stroke="#60A5FA" stroke-opacity="0.45"/>
+      <path d="M96 34c-22 0-38 16-38 38v30l-14 22v8h104v-8l-14-22V72c0-22-16-38-38-38Z" fill="none" stroke="#2DD4BF" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M82 142c4 12 24 12 28 0" fill="none" stroke="#2DD4BF" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="146" cy="34" r="17" fill="#F87171"/>
+      <text x="146" y="41" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="700" text-anchor="middle">!</text>
+    </g>
+    <rect x="42" y="288" width="216" height="16" rx="8" fill="#94A3B8" fill-opacity="0.3"/>
+    <rect x="42" y="320" width="150" height="16" rx="8" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="42" y="366" width="216" height="70" rx="18" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.35"/>
+    <circle cx="76" cy="401" r="16" fill="#2DD4BF" fill-opacity="0.6"/>
+    <rect x="104" y="388" width="118" height="10" rx="5" fill="#94A3B8" fill-opacity="0.4"/>
+    <rect x="104" y="408" width="78" height="10" rx="5" fill="#94A3B8" fill-opacity="0.22"/>
+    <rect x="42" y="452" width="216" height="24" rx="12" fill="url(#accent)" fill-opacity="0.8"/>
+  </g>
+  <g font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif">
+    <text x="90" y="150" fill="#60A5FA" font-size="22" font-weight="700" letter-spacing="5">FULL-STACK · IRJET 2025</text>
+    <text x="90" y="290" fill="#F8FAFC" font-size="72" font-weight="700" letter-spacing="-2">Expiry Alert</text>
+    <text x="90" y="375" fill="#F8FAFC" font-size="72" font-weight="700" letter-spacing="-2">System</text>
+    <text x="90" y="455" fill="#94A3B8" font-size="28">Real-time alerts · Secure access · Mobile</text>
+    <g transform="translate(90 560)">
+      <rect width="300" height="56" rx="28" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.4"/>
+      <text x="150" y="36" fill="#BFDBFE" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="1">PROJECT COVER PLACEHOLDER</text>
+    </g>
+  </g>
+</svg>
